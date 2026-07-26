@@ -21,13 +21,12 @@
   </a>
 </h1>
 
-<h2>업로드 · 이미지 표시</h2>
+<h2>
+  <a href="https://github.com/mindjuk/joka/wiki/하나의-결정이-남긴-다섯-갈래">
+    업로드 · 이미지 표시
+  </a>
+</h2>
 <ul>
-  <li>
-    <a href="https://github.com/mindjuk/joka/wiki/하나의-결정이-남긴-다섯-갈래">
-      하나의 결정이 남긴 다섯 갈래
-    </a>
-  </li>
   <li>
     <a href="https://github.com/mindjuk/joka/wiki/180초-뒤-죽는-URL">
       180초 뒤 죽는 URL
@@ -38,15 +37,19 @@
       빠른 업로드보다 정직한 진행률
     </a>
   </li>
-</ul>
-
-<h2>로그 · 관측 · 데이터 수집</h2>
-<ul>
   <li>
-    <a href="https://github.com/mindjuk/joka/wiki/알림이-많으면-알림을-안-보게-된다">
-      알림이 많으면 알림을 안 보게 된다
+    <a href="https://github.com/mindjuk/joka/wiki/방금-올린-사진을-다시-받지-않는다">
+      방금 올린 사진을 다시 받지 않는다
     </a>
   </li>
+</ul>
+
+<h2>
+  <a href="https://github.com/mindjuk/joka/wiki/알림이-많으면-알림을-안-보게-된다">
+    로그 · 모니터링 · 데이터 수집
+  </a>
+</h2>
+<ul>
   <li>
     <a href="https://github.com/mindjuk/joka/wiki/정상-동작이-오류로-보고될-때">
       정상 동작이 오류로 보고될 때
