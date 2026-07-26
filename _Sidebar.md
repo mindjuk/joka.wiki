@@ -56,8 +56,8 @@
     </a>
   </li>
   <li>
-    <a href="https://github.com/mindjuk/joka/wiki/5명의-앱에서-10퍼센트-샘플링은-0건이다">
-      5명의 앱에서 10% 샘플링은 0건이다
+    <a href="https://github.com/mindjuk/joka/wiki/행동-기록을-직접-모으기로-했다">
+      행동 기록을 직접 모으기로 했다
     </a>
   </li>
   <li>
@@ -88,8 +88,8 @@
     </a>
   </li>
   <li>
-    <a href="https://github.com/mindjuk/joka/wiki/파일-없는-사진-기록">
-      파일 없는 사진 기록
+    <a href="https://github.com/mindjuk/joka/wiki/DRAFT-PREPARING-COMPLETE-상태-머신">
+      DRAFT-PREPARING-COMPLETE 상태 머신
     </a>
   </li>
 </ul>
@@ -97,8 +97,8 @@
 <h2>API 계약 · 인증</h2>
 <ul>
   <li>
-    <a href="https://github.com/mindjuk/joka/wiki/타입은-컴파일이-끝나면-사라진다">
-      타입은 컴파일이 끝나면 사라진다
+    <a href="https://github.com/mindjuk/joka/wiki/OpenAPI-단일-원본,-계약-위반은-따로-센다">
+      OpenAPI 단일 원본, 계약 위반은 따로 센다
     </a>
   </li>
   <li>
